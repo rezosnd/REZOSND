@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="1200" height="108" role="img" aria-labelledby="t">
+<title id="t">Building with purpose. Learning by creating.</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".9"><stop stop-color="#091521"/><stop offset=".55" stop-color="#18373c"/><stop offset="1" stop-color="#0e232c"/></linearGradient>
+  <linearGradient id="line" x2="1"><stop stop-color="#65d5c5" stop-opacity="0"/><stop offset=".5" stop-color="#65d5c5" stop-opacity=".85"/><stop offset="1" stop-color="#65d5c5" stop-opacity="0"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="108" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="108" fill="url(#bg)"/>
+  <path d="M0 87Q154 55 321 85T647 82 939 84 1200 71V108H0Z" fill="#102a30"/>
+  <path d="M0 98Q139 80 299 98T635 96 962 95 1200 86V108H0Z" fill="#10242c"/>
+  <path d="M0 1H1200" stroke="url(#line)" stroke-width="2"/>
+  <g fill="#b5e6dd" opacity=".6"><circle cx="115" cy="24" r="1.6"/><circle cx="226" cy="44" r="1.1"/><circle cx="970" cy="27" r="1"/><circle cx="1088" cy="41" r="1.4"/><circle cx="73" cy="62" r="1.1"/><circle cx="1111" cy="17" r="1.1"/><animate attributeName="opacity" values=".4;.8;.4" dur="4s" repeatCount="indefinite"/></g>
+  <text x="600" y="49" text-anchor="middle" fill="#e1f3e9" font-size="21" font-weight="600" letter-spacing=".2" font-family="Inter, system-ui, Segoe UI, Arial, sans-serif">Building with purpose. Learning by creating.</text>
+  <text x="600" y="73" text-anchor="middle" font-size="11" fill="#82aeb0" letter-spacing="2.4" font-family="Inter, system-ui, Segoe UI, Arial, sans-serif">REHAN SUMAN  /  VERITASCO</text>
+  <rect x="1" y="1" width="1198" height="106" rx="11" fill="none" stroke="#65d5c5" stroke-opacity=".24"/>
+</g></svg>
